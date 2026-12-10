@@ -22,6 +22,10 @@ Previously Used Technologies (Also Worked With)
   Blender, GIMP, Inkscape; JIRA;
 
 Work Experience
+  Dec.2026 - current : Founder @ VesselsWanted.com, Kyiv, UA. Building an
+    international maritime marketplace focused on active vessel purchase
+    requirements. Connecting buyers with shipowners, shipbrokers, and sellers
+    through public buying requests, private broker listings, direct vessel offers.
   Mar.2026 - current : Founder & CTO @ Ships.trade, Kyiv, UA. Built and launched a
     multilingual maritime marketplace for buying, selling, and chartering vessels.
     Developed the web platform and backend services, and shaped the product
