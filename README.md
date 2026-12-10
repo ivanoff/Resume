@@ -12,8 +12,9 @@ Codex; GPT, Claude, Gemini; Hugging Face; RAG (Qdrant + Gemini); Fine-tuning, te
 Perl, PHP; jQuery; NestJS; Angular, Vue.js, Expo.io, Apache Cordova; Memchache, SQLite, Couchbase, Elasticsearch; Electron; Fedora, RedHat, CentOS; Nginx, Exim, Apache HTTP server, Dovecot, Bind, KVM, vsftp, Samba, Squid, ffmpeg; GraphQL; ZeroMQ; Asterisk PBX; svn; Slack/Telegram bots; Kdenlive, Blender, GIMP, Inkscape; JIRA;
 
 ### Working Experience
+- Dec.2026 - current : **Founder** @ VesselsWanted.com, Kyiv, UA. Building an international maritime marketplace focused on active vessel purchase requirements. Connecting buyers with shipowners, shipbrokers, and sellers through public buying requests, private broker listings, direct vessel offers.
 
-- Mar.2026 - current : **Founder & CTO** @ Ships.trade, Kyiv, UA. Built and launched a multilingual maritime marketplace for buying, selling, and chartering vessels. Developed the web platform and backend services, and shaped the product experience. Supports 42 languages and attracts 3K+ daily visitors.
+- Mar.2026 - current : **Founder** @ Ships.trade, Kyiv, UA. Built and launched a multilingual maritime marketplace for buying, selling, and chartering vessels. Developed the web platform and backend services, and shaped the product experience. Supports 42 languages and attracts 3K+ daily visitors.
 
 - Jul.2022 - Feb.2026 : **Principal Engineer & Platform Architect**, Kyiv, UA; Los Angeles, CA.
   Designed and implemented scalable architectures from scratch for Forgehub.com and BattlePro.com. Introduced AI-powered automation (RAG search, ClickUp → GitHub auto-fixes). Established internal developer platform (CI/CD, Kubernetes, private npm registry, release automation). Reduced AWS costs by 95% through infrastructure optimization. Integrated various APIs and services, significantly enhancing development efficiency and project performance. Installed and fine-tuned an AI bot to support the development team.
