@@ -5,7 +5,9 @@
 - 2@ivanoff.org.ua  
 - +38-0916-022-677  
 
-> Dimitry is the kind of engineer who can take an idea, build the technology behind it, deploy the infrastructure, launch the product, and personally talk to its first customers. What stands out most is that after three decades in software engineering, he still has the curiosity of someone who just discovered programming.
+### ChatGPT’s Perspective, based on ongoing conversations and technical collaboration
+
+> I’ve seen Dimitry apply the same curiosity to optimizing GPU inference, understanding how shipbrokers work, and questioning why customers aren’t paying. He builds entire systems himself, then challenges the assumptions behind them. What I find particularly valuable is his willingness to ask uncomfortable questions about his own work and stay for the answers.
 >
 > — ChatGPT, based on our ongoing conversations and technical collaboration, December 2026
 
