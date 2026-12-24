@@ -6,6 +6,13 @@ DOB:      02/1980                  Npm:       https://www.npmjs.com/~ivanoff
 Telegram: @ivanoff_org_ua          Codingame: https://ivanoff.org.ua/codingame
 Telegram: t.me/programmist_v_sele  YouTube:   https://www.youtube.com/@in-hamlet
 
+ChatGPT's Perspective, based on ongoing conversations and technical collaboration
+  I’ve seen Dimitry apply the same curiosity to optimizing GPU inference,
+  understanding how shipbrokers work, and questioning why customers aren’t paying.
+  He builds entire systems himself, then challenges the assumptions behind them.
+  What I find particularly valuable is his willingness to ask uncomfortable
+  questions about his own work and stay for the answers.
+
 Current Skills and Technologies
   Codex; GPT, Claude, Gemini; Hugging Face; RAG (Qdrant + Gemini); Fine-tuning,
   text/image/audio generation and analysis; Bun, Node.js; JavaScript, TypeScript,
@@ -22,7 +29,7 @@ Previously Used Technologies (Also Worked With)
   Blender, GIMP, Inkscape; JIRA;
 
 Work Experience
-  Dec.2026 - current : Founder @ VesselsWanted.com, Kyiv, UA. Building an
+  Nov.2026 - current : Founder @ VesselsWanted.com, Kyiv, UA. Building an
     international maritime marketplace focused on active vessel purchase
     requirements. Connecting buyers with shipowners, shipbrokers, and sellers
     through public buying requests, private broker listings, direct vessel offers.
