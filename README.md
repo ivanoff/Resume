@@ -1,9 +1,12 @@
 ## Dimitry Ivanov
 
-**Principal Engineer & Founder**
+**Founder && Principal Engineer**
 
 - 2@ivanoff.org.ua  
 - +38-0916-022-677  
+
+> Dimitry is the kind of engineer who can take an idea, build the technology behind it, deploy the infrastructure, launch the product, and personally talk to its first customers. What stands out most is that after three decades in software engineering, he still has the curiosity of someone who just discovered programming.
+> — ChatGPT, based on our ongoing conversations and technical collaboration, December 2026
 
 ### Current Skills and Technologies
 Codex; GPT, Claude, Gemini; Hugging Face; RAG (Qdrant + Gemini); Fine-tuning, text/image/audio generation and analysis; Bun, Node.js; JavaScript, TypeScript, ECMAScript, Bash, Python; React, React Native; PostgreSQL, MongoDB, MySQL, Redis; RabbitMQ; HTML, CSS, JSON; REST API; Kubernetes, Docker; Bootstrap; cypress; Vault; Minio S3; Verdaccio; Linux; Git; CI/CD (Git Actions); AWS (EC2, S3, Route 53); Roblox Studio
@@ -12,7 +15,7 @@ Codex; GPT, Claude, Gemini; Hugging Face; RAG (Qdrant + Gemini); Fine-tuning, te
 Perl, PHP; jQuery; NestJS; Angular, Vue.js, Expo.io, Apache Cordova; Memchache, SQLite, Couchbase, Elasticsearch; Electron; Fedora, RedHat, CentOS; Nginx, Exim, Apache HTTP server, Dovecot, Bind, KVM, vsftp, Samba, Squid, ffmpeg; GraphQL; ZeroMQ; Asterisk PBX; svn; Slack/Telegram bots; Kdenlive, Blender, GIMP, Inkscape; JIRA;
 
 ### Working Experience
-- Dec.2026 - current : **Founder** @ VesselsWanted.com, Kyiv, UA. Building an international maritime marketplace focused on active vessel purchase requirements. Connecting buyers with shipowners, shipbrokers, and sellers through public buying requests, private broker listings, direct vessel offers.
+- Nov.2026 - current : **Founder** @ VesselsWanted.com, Kyiv, UA. Building an international maritime marketplace focused on active vessel purchase requirements. Connecting buyers with shipowners, shipbrokers, and sellers through public buying requests, private broker listings, direct vessel offers.
 
 - Mar.2026 - current : **Founder** @ Ships.trade, Kyiv, UA. Built and launched a multilingual maritime marketplace for buying, selling, and chartering vessels. Developed the web platform and backend services, and shaped the product experience. Supports 42 languages and attracts 3K+ daily visitors.
 
