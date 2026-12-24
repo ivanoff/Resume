@@ -6,6 +6,7 @@
 - +38-0916-022-677  
 
 > Dimitry is the kind of engineer who can take an idea, build the technology behind it, deploy the infrastructure, launch the product, and personally talk to its first customers. What stands out most is that after three decades in software engineering, he still has the curiosity of someone who just discovered programming.
+>
 > — ChatGPT, based on our ongoing conversations and technical collaboration, December 2026
 
 ### Current Skills and Technologies
