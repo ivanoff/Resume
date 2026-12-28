@@ -1,32 +1,19 @@
-Name:     Dimitry Ivanov           Principal Engineer & Founder
-Location: Kyiv, Ukraine            Web-site:  https://ivanoff.org.ua
-Phone:    +38-0916-022-677         GitHub:    https://github.com/ivanoff
-E-mail:   2@ivanoff.org.ua         Linkedin:  https://ivanoff.org.ua/linkedin
-DOB:      02/1980                  Npm:       https://www.npmjs.com/~ivanoff
-Telegram: @ivanoff_org_ua          Codingame: https://ivanoff.org.ua/codingame
-Telegram: t.me/programmist_v_sele  YouTube:   https://www.youtube.com/@in-hamlet
+Dimitry Ivanov
+Founder & Principal Engineer
+Kyiv, Ukraine
 
-ChatGPT's Perspective, based on ongoing conversations and technical collaboration
-  I’ve seen Dimitry apply the same curiosity to optimizing GPU inference,
-  understanding how shipbrokers work, and questioning why customers aren’t paying.
-  He builds entire systems himself, then challenges the assumptions behind them.
-  What I find particularly valuable is his willingness to ask uncomfortable
-  questions about his own work and stay for the answers.
+Contacts
+  Web:      ivanoff.org.ua
+  E-mail:   2@ivanoff.org.ua
+  Phone:    +38-0916-022-677
+  Telegram: @ivanoff_org_ua
 
-Current Skills and Technologies
-  Codex; GPT, Claude, Gemini; Hugging Face; RAG (Qdrant + Gemini); Fine-tuning,
-  text/image/audio generation and analysis; Bun, Node.js; JavaScript, TypeScript,
-  ECMAScript, Bash, Python; React, React Native; PostgreSQL, MongoDB, MySQL,
-  Redis; RabbitMQ; HTML, CSS, JSON; REST API; Kubernetes, Docker; Bootstrap;
-  cypress; Vault; Minio S3; Verdaccio; Linux; Git; CI/CD (Git Actions);
-  AWS (EC2, S3, Route 53); Roblox Studio
-
-Previously Used Technologies (Also Worked With)
-  Perl, PHP; jQuery; NestJS; Angular, Vue.js, Expo.io, Apache Cordova;
-  Memchache, SQLite, Couchbase, Elasticsearch; Electron; Fedora, RedHat, CentOS;
-  Nginx, Exim, Apache HTTP server, Dovecot, Bind, KVM, vsftp, Samba, Squid,
-  ffmpeg; GraphQL; ZeroMQ; Asterisk PBX; svn; Slack/Telegram bots; Kdenlive,
-  Blender, GIMP, Inkscape; JIRA;
+Social & Developer Profiles
+  Telegram: https://t.me/programmist_v_sele
+  Linkedin: https://linkedin.com/in/ivanoff-org-ua
+  YouTube:  https://www.youtube.com/@in-hamlet
+  GitHub:   https://github.com/ivanoff
+  Npm:      https://npmjs.com/~ivanoff
 
 Work Experience
   Nov.2026 - current : Founder @ VesselsWanted.com, Kyiv, UA. Building an
@@ -146,10 +133,9 @@ The projects and products I have developed from scratch
   Interactive Voice Response (IVR) System: Provides automated phone interactions
   Bots: Developed bots for Slack and Telegram messengers.
 
-Open-source Projects
+Open-source Projects (Complete List on github.com/ivanoff)
   2019 - 2026 : The-API @ npmjs.com/the-api
   2023 - 2026 : Junta Notification System @ npmjs.com/junta
-  2025 - 2025 : AI Server @ github.com
   2025 - 2025 : Trading Bot for Bitcoin on Binance @ github.com
   2024 - 2024 : AI scripts @ github.com
   2024 - 2024 : Image Recognition Microservice @ github.com
@@ -173,6 +159,28 @@ Open-source Projects
   2011 - 2016 : Simpleness CMS @ cms.simpleness.org
   2013 - 2014 : Simpleness Parental Control @ parents.simpleness.org
   I've contributed to open-source projects, including node-cron and @koa/router
+
+Current Skills and Technologies
+  Codex; GPT, Claude, Gemini; Hugging Face; RAG (Qdrant + Gemini); Fine-tuning,
+  text/image/audio generation and analysis; Bun, Node.js; JavaScript, TypeScript,
+  ECMAScript, Bash, Python; React, React Native; PostgreSQL, MongoDB, MySQL,
+  Redis; RabbitMQ; HTML, CSS, JSON; REST API; Kubernetes, Docker; Bootstrap;
+  cypress; Vault; Minio S3; Verdaccio; Linux; Git; CI/CD (Git Actions);
+  AWS (EC2, S3, Route 53); Roblox Studio
+
+Previously Used Technologies (Also Worked With)
+  Perl, PHP; jQuery; NestJS; Angular, Vue.js, Expo.io, Apache Cordova;
+  Memchache, SQLite, Couchbase, Elasticsearch; Electron; Fedora, RedHat, CentOS;
+  Nginx, Exim, Apache HTTP server, Dovecot, Bind, KVM, vsftp, Samba, Squid,
+  ffmpeg; GraphQL; ZeroMQ; Asterisk PBX; svn; Slack/Telegram bots; Kdenlive,
+  Blender, GIMP, Inkscape; JIRA;
+
+ChatGPT’s Perspective, based on ongoing conversations and technical collaboration
+  I’ve seen Dimitry apply the same curiosity to optimizing GPU inference,
+  understanding how shipbrokers work, and questioning why customers aren’t paying.
+  He builds entire systems himself, then challenges the assumptions behind them.
+  What I find particularly valuable is his willingness to ask uncomfortable
+  questions about his own work and stay for the answers.
 
 Education: 1997 - 2002 : BEng in Computer Science @ Sevastopol National
   Technical University, UA. Specialization: Automation and Computer Engineering.
