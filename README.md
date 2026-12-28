@@ -1,21 +1,21 @@
 ## Dimitry Ivanov
 
-**Founder && Principal Engineer**
+**Founder & Principal Engineer**
 
-- 2@ivanoff.org.ua  
-- +38-0916-022-677  
+Kyiv, Ukraine
 
-### ChatGPT’s Perspective, based on ongoing conversations and technical collaboration
+### Contacts
+- **Web**: ivanoff.org.ua
+- **E-mail**: 2@ivanoff.org.ua
+- **Phone**: +38-0916-022-677
+- **Telegram**: @ivanoff_org_ua
 
-> I’ve seen Dimitry apply the same curiosity to optimizing GPU inference, understanding how shipbrokers work, and questioning why customers aren’t paying. He builds entire systems himself, then challenges the assumptions behind them. What I find particularly valuable is his willingness to ask uncomfortable questions about his own work and stay for the answers.
->
-> — ChatGPT, based on our ongoing conversations and technical collaboration, December 2026
-
-### Current Skills and Technologies
-Codex; GPT, Claude, Gemini; Hugging Face; RAG (Qdrant + Gemini); Fine-tuning, text/image/audio generation and analysis; Bun, Node.js; JavaScript, TypeScript, ECMAScript, Bash, Python; React, React Native; PostgreSQL, MongoDB, MySQL, Redis; RabbitMQ; HTML, CSS, JSON; REST API; Kubernetes, Docker; Bootstrap; cypress; Vault; Minio S3; Verdaccio; Linux; Git; CI/CD (Git Actions); AWS (EC2, S3, Route 53); Roblox Studio
-
-#### Outdated Skills and Technologies
-Perl, PHP; jQuery; NestJS; Angular, Vue.js, Expo.io, Apache Cordova; Memchache, SQLite, Couchbase, Elasticsearch; Electron; Fedora, RedHat, CentOS; Nginx, Exim, Apache HTTP server, Dovecot, Bind, KVM, vsftp, Samba, Squid, ffmpeg; GraphQL; ZeroMQ; Asterisk PBX; svn; Slack/Telegram bots; Kdenlive, Blender, GIMP, Inkscape; JIRA;
+### Social & Developer Profiles
+- **Telegram**: https://t.me/programmist_v_sele
+- **Linkedin**: https://linkedin.com/in/ivanoff-org-ua
+- **YouTube**: https://www.youtube.com/@in-hamlet
+- **GitHub**: https://github.com/ivanoff
+- **Npm**: https://npmjs.com/~ivanoff
 
 ### Working Experience
 - Nov.2026 - current : **Founder** @ VesselsWanted.com, Kyiv, UA. Building an international maritime marketplace focused on active vessel purchase requirements. Connecting buyers with shipowners, shipbrokers, and sellers through public buying requests, private broker listings, direct vessel offers.
@@ -114,6 +114,18 @@ Perl, PHP; jQuery; NestJS; Angular, Vue.js, Expo.io, Apache Cordova; Memchache, 
 - 2013 - 2014: **Simpleness Parental Control** @ parents.simpleness.org
 - I've contributed to open-source projects, including node-cron and @koa/router
 
+### Current Skills and Technologies
+Codex; GPT, Claude, Gemini; Hugging Face; RAG (Qdrant + Gemini); Fine-tuning, text/image/audio generation and analysis; Bun, Node.js; JavaScript, TypeScript, ECMAScript, Bash, Python; React, React Native; PostgreSQL, MongoDB, MySQL, Redis; RabbitMQ; HTML, CSS, JSON; REST API; Kubernetes, Docker; Bootstrap; cypress; Vault; Minio S3; Verdaccio; Linux; Git; CI/CD (Git Actions); AWS (EC2, S3, Route 53); Roblox Studio
+
+#### Outdated Skills and Technologies
+Perl, PHP; jQuery; NestJS; Angular, Vue.js, Expo.io, Apache Cordova; Memchache, SQLite, Couchbase, Elasticsearch; Electron; Fedora, RedHat, CentOS; Nginx, Exim, Apache HTTP server, Dovecot, Bind, KVM, vsftp, Samba, Squid, ffmpeg; GraphQL; ZeroMQ; Asterisk PBX; svn; Slack/Telegram bots; Kdenlive, Blender, GIMP, Inkscape; JIRA;
+
+### ChatGPT’s Perspective, based on ongoing conversations and technical collaboration
+
+> I’ve seen Dimitry apply the same curiosity to optimizing GPU inference, understanding how shipbrokers work, and questioning why customers aren’t paying. He builds entire systems himself, then challenges the assumptions behind them. What I find particularly valuable is his willingness to ask uncomfortable questions about his own work and stay for the answers.
+>
+> — ChatGPT, based on our ongoing conversations and technical collaboration, December 2026
+
 ### Education
 - 1997 - 2002: **BEng in Computer Science @ Sevastopol National Technical University, Ukraine**. Specialization in Automation and Computer Engineering.
 
@@ -132,17 +144,3 @@ Perl, PHP; jQuery; NestJS; Angular, Vue.js, Expo.io, Apache Cordova; Memchache, 
 #### Sponsor Experience
 - 2009 - 2017: Jourfixe Classical Music @ Bulgakov House, Kyiv, Ukraine
 - 2012 - 2016: Spendiarov’s International Composers Competition @ Yalta, Ukraine
-
-### Links and Contacts
-- **Location**: Kyiv, Ukraine
-- **Phone**: +38-0916-022-677
-- **Email**: 2@ivanoff.org.ua
-- **Telegram**: @ivanoff_org_ua
-- **Website**: http://ivanoff.org.ua
-- **Date of Birth**: 02/1980
-- **GitHub**: https://github.com/ivanoff
-- **NPM**: https://www.npmjs.com/~ivanoff
-- **LinkedIn**: https://ivanoff.org.ua/linkedin
-- **CodinGame**: https://ivanoff.org.ua/codingame
-- **YouTube**: https://www.youtube.com/@in-hamlet
-- **Telegram**: https://t.me/programmist_v_sele
