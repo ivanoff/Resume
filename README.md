@@ -5,7 +5,7 @@
 Kyiv, Ukraine
 
 ### Contacts
-- **Web**: ivanoff.org.ua
+- **Web**: https://ivanoff.org.ua
 - **E-mail**: 2@ivanoff.org.ua
 - **Phone**: +38-0916-022-677
 - **Telegram**: @ivanoff_org_ua
@@ -18,11 +18,11 @@ Kyiv, Ukraine
 - **Npm**: https://npmjs.com/~ivanoff
 
 ### Working Experience
-- Nov.2026 - current : **Founder** @ VesselsWanted.com, Kyiv, UA. Building an international maritime marketplace focused on active vessel purchase requirements. Connecting buyers with shipowners, shipbrokers, and sellers through public buying requests, private broker listings, direct vessel offers.
+- Nov.2026 - current : **Founder @ VesselsWanted.com**. Building an international maritime marketplace focused on active vessel purchase requirements. Connecting buyers with shipowners, shipbrokers, and sellers through public buying requests, private broker listings, direct vessel offers.
 
-- Mar.2026 - current : **Founder** @ Ships.trade, Kyiv, UA. Built and launched a multilingual maritime marketplace for buying, selling, and chartering vessels. Developed the web platform and backend services, and shaped the product experience. Supports 42 languages and attracts 3K+ daily visitors.
+- Mar.2026 - current : **Founder @ Ships.trade**. Built and launched a multilingual maritime marketplace for buying, selling, and chartering vessels. Developed the web platform and backend services, and shaped the product experience. Supports 42 languages and attracts 3K+ daily visitors.
 
-- Jul.2022 - Feb.2026 : **Principal Engineer & Platform Architect**, Kyiv, UA; Los Angeles, CA.
+- Jul.2022 - Feb.2026 : **Principal Engineer & Platform Architect @ Battlepro**, Kyiv, UA; Los Angeles, CA.
   Designed and implemented scalable architectures from scratch for Forgehub.com and BattlePro.com. Introduced AI-powered automation (RAG search, ClickUp → GitHub auto-fixes). Established internal developer platform (CI/CD, Kubernetes, private npm registry, release automation). Reduced AWS costs by 95% through infrastructure optimization. Integrated various APIs and services, significantly enhancing development efficiency and project performance. Installed and fine-tuned an AI bot to support the development team.
 
 - Nov.2021 - Jul.2022 : **Senior Software Engineer @ Kitsoft**. Kyiv, UA.
@@ -43,7 +43,10 @@ Kyiv, Ukraine
 - Oct.2012 - Jun.2013 : **Senior Perl Developer, Configuration Manager @ Luxoft**. Kyiv, UA.
   Provided outsourced support and development services for a major German global banking and financial services company.
 
-- Jun.2010 - Sep.2012 : **Lead Perl Developer @ SP Chizhov**. Kyiv, UA.
+- Feb.2012 - Sep.2012 : **Founder & Ship Broker @ ship.org.ua**. Kyiv, UA.
+  Independent ship brokerage business specializing in vessel sales and purchase.
+
+- Jun.2010 - Feb.2012 : **Lead Perl Developer @ SP Chizhov**. Kyiv, UA.
   Developed a VOIP billing system, a VOIP call transfer system, and a centralized management system based on KVM. Also created a screen recognition system.
 
 - Jun.2008 - May.2010 : **Junior Perl Developer, Middle PHP Developer @ Information Holding 1559**. Kyiv, UA.
@@ -54,6 +57,7 @@ Kyiv, Ukraine
 - Jan.2000 - May.2008 : **Freelance Web Developer**, Sevastopol, UA. Designed and developed diverse web solutions, including corporate websites, dating platforms, social networks, and affiliate-driven projects.
 
 ### Projects and Products From Scratch
+- **the-AV.com**: Antivirus API for Developers.
 - **ApiForSearch.com**: A REST API for document search with typo tolerance, filters, sorting, and variants. Can hide document data and return only IDs.
 - **Lava! Lava! Lava!**: Roblox game. Run across floating platforms, jump, sprint, and outplay the environment to reach the final platform. Play solo or race against friends.
 - **AI Server**: A TypeScript microservice providing an API compatible with OpenAI and Claude for working with local LLM models through node-llama-cpp.
